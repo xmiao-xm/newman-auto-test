@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="newman_test" tests="1" time="1.537">
+  <testsuite name="获取id=2的用户信息" id="591e028a-c810-4c02-a4bb-442e08301b2c" timestamp="2026-07-14T08:04:49.311Z" tests="3" failures="0" errors="0" time="1.537">
+    <testcase name="状态码是 200" time="1.537" classname="Id2"/>
+    <testcase name="返回的用户 ID 是 2" time="1.537" classname="Id2"/>
+    <testcase name="用户数据包含 email" time="1.537" classname="Id2"/>
+  </testsuite>
+</testsuites>
